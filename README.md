@@ -109,11 +109,6 @@
 😊 Kling Team, CUHK MMLab, NJU, [VR-Thinker: Boosting Video Reward Models through Thinking-with-Image Reasoning](https://arxiv.org/pdf/2510.10518).
 
 😊 CUHK MMLab, [Delving into RL for Image Generation with CoT: A Study on DPO vs. GRPO](https://arxiv.org/pdf/2505.17017). [![[code]](https://img.shields.io/github/stars/ZiyuGuo99/Image-Generation-CoT)](https://github.com/ZiyuGuo99/Image-Generation-CoT)
-| Method     | HPS | ImageReward | UnifiedReward |
-|------------|-----------|-----------|-----------|
-|  Janus-Pro + DPO        | 77.3      | 77.7      | **80.0**      |
-| Janus-Pro + GRPO       | 79.2      | 79.3      | **81.0**      |
-| Janus-Pro + Best-of-4  | 82.1      | 82.4      | **84.5**      |
 
 😊 Tencent Hunyuan X, [X-Omni: Reinforcement Learning Makes Discrete Autoregressive Image Generative Models Great Again](https://arxiv.org/pdf/2507.22058). [![[code]](https://img.shields.io/github/stars/X-Omni-Team/X-Omni)](https://github.com/X-Omni-Team/X-Omni)
 
