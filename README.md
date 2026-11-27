@@ -74,6 +74,16 @@
 
 ### ✨ **Awesome Works using UnifiedReward**
 
+😊 Adobe Research, Carnegie Mellon University, [Stepwise Credit Assignment for GRPO on Flow-Matching Models](https://arxiv.org/pdf/2603.28718).
+
+😊 Tencent Hunyuan, [UniRL: A Framework for Unified Multimodal Model Reinforcement Learning](https://github.com/Tencent-Hunyuan/UniRL). [![[code]](https://img.shields.io/github/stars/Tencent-Hunyuan/UniRL)](https://github.com/Tencent-Hunyuan/UniRL)
+
+😊 Peking University, Rabbitpre AI, [UniWorld-V2: Reinforce Image Editing with Diffusion Negative-aware Finetuning and MLLM Implicit Feedback](https://arxiv.org/pdf/2510.16888). [![[code]](https://img.shields.io/github/stars/PKU-YuanGroup/UniWorld?label=UniWorld%20repo)](https://github.com/PKU-YuanGroup/UniWorld)
+
+😊 Tencent WeChat HPC / Vision, Peking University, [StageBreaker: Shifting Video RL Post-Training Scheduling from Stages down to Data Dependencies](https://arxiv.org/pdf/2610.16691).
+
+😊 Alibaba, Peking University, [RubricRM: Generative Reward Modeling via Dynamic Rubrics for Image Generation and Editing](https://arxiv.org/pdf/2608.26956).
+
 😊 Meta, [Transition Matching: Scalable and Flexible Generative Modeling](https://arxiv.org/pdf/2506.23589).
 
 😊 Meta, [Multimodal RewardBench 2: Evaluating Omni Reward Models for Interleaved Text and Image](https://arxiv.org/pdf/2512.16899).
@@ -84,7 +94,7 @@
 
 😊 Apple, Fudan, [UniGen-1.5: Enhancing Image Generation and Editing through Reward Unification in Reinforcement Learning](https://arxiv.org/pdf/2511.14760).
 
-😊 ByteDance, [MammothModa2: A Unified AR–Diffusion Framework for Multimodal Understanding and Generation](https://arxiv.org/pdf/2511.18262).
+😊 ByteDance, [MammothModa2: A Unified AR–Diffusion Framework for Multimodal Understanding and Generation](https://arxiv.org/pdf/2511.18262). [![[code]](https://img.shields.io/github/stars/bytedance/mammothmoda)](https://github.com/bytedance/mammothmoda)
 
 😊 NPU, PKU, CUHK, [Are We Ready for RL in Text-to-3D Generation? A Progressive Investigation](https://arxiv.org/pdf/2512.10949).
 
