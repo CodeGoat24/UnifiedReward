@@ -78,6 +78,8 @@
 
 😊 Tencent Hunyuan, [UniRL: A Framework for Unified Multimodal Model Reinforcement Learning](https://github.com/Tencent-Hunyuan/UniRL). [![[code]](https://img.shields.io/github/stars/Tencent-Hunyuan/UniRL)](https://github.com/Tencent-Hunyuan/UniRL)
 
+😊 VeRL-Omni, [Qwen-Image DualGRPO Training Recipe](https://github.com/verl-project/verl-omni/pull/754). [![[code]](https://img.shields.io/github/stars/verl-project/verl-omni)](https://github.com/verl-project/verl-omni)
+
 😊 Peking University, Rabbitpre AI, [UniWorld-V2: Reinforce Image Editing with Diffusion Negative-aware Finetuning and MLLM Implicit Feedback](https://arxiv.org/pdf/2510.16888). [![[code]](https://img.shields.io/github/stars/PKU-YuanGroup/UniWorld?label=UniWorld%20repo)](https://github.com/PKU-YuanGroup/UniWorld)
 
 😊 Tencent WeChat HPC / Vision, Peking University, [StageBreaker: Shifting Video RL Post-Training Scheduling from Stages down to Data Dependencies](https://arxiv.org/pdf/2610.16691).
